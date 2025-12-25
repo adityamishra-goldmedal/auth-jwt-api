@@ -1,0 +1,4 @@
+# Visual Studio files and folders
+.vs/
+*.user
+*.suo

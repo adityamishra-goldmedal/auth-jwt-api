@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenov\\OneDrive\\Desktop\\112025\\AuthJwtAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D077DE9E-D441-4DB4-85BE-9E71B3A271B4}|AuthJwtAPI\\AuthJwtAPI.csproj|c:\\users\\lenov\\onedrive\\desktop\\112025\\authjwtapi\\authjwtapi\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D077DE9E-D441-4DB4-85BE-9E71B3A271B4}|AuthJwtAPI\\AuthJwtAPI.csproj|solutionrelative:authjwtapi\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D077DE9E-D441-4DB4-85BE-9E71B3A271B4}|AuthJwtAPI\\AuthJwtAPI.csproj|c:\\users\\lenov\\onedrive\\desktop\\112025\\authjwtapi\\authjwtapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D077DE9E-D441-4DB4-85BE-9E71B3A271B4}|AuthJwtAPI\\AuthJwtAPI.csproj|solutionrelative:authjwtapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D077DE9E-D441-4DB4-85BE-9E71B3A271B4}|AuthJwtAPI\\AuthJwtAPI.csproj|c:\\users\\lenov\\onedrive\\desktop\\112025\\authjwtapi\\authjwtapi\\services\\validationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D077DE9E-D441-4DB4-85BE-9E71B3A271B4}|AuthJwtAPI\\AuthJwtAPI.csproj|solutionrelative:authjwtapi\\services\\validationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D077DE9E-D441-4DB4-85BE-9E71B3A271B4}|AuthJwtAPI\\AuthJwtAPI.csproj|c:\\users\\lenov\\onedrive\\desktop\\112025\\authjwtapi\\authjwtapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D077DE9E-D441-4DB4-85BE-9E71B3A271B4}|AuthJwtAPI\\AuthJwtAPI.csproj|solutionrelative:authjwtapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D077DE9E-D441-4DB4-85BE-9E71B3A271B4}|AuthJwtAPI\\AuthJwtAPI.csproj|c:\\users\\lenov\\onedrive\\desktop\\112025\\authjwtapi\\authjwtapi\\controllers\\qrcodecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D077DE9E-D441-4DB4-85BE-9E71B3A271B4}|AuthJwtAPI\\AuthJwtAPI.csproj|solutionrelative:authjwtapi\\controllers\\qrcodecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D077DE9E-D441-4DB4-85BE-9E71B3A271B4}|AuthJwtAPI\\AuthJwtAPI.csproj|c:\\users\\lenov\\onedrive\\desktop\\112025\\authjwtapi\\authjwtapi\\models\\qrdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D077DE9E-D441-4DB4-85BE-9E71B3A271B4}|AuthJwtAPI\\AuthJwtAPI.csproj|solutionrelative:authjwtapi\\models\\qrdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D077DE9E-D441-4DB4-85BE-9E71B3A271B4}|AuthJwtAPI\\AuthJwtAPI.csproj|c:\\users\\lenov\\onedrive\\desktop\\112025\\authjwtapi\\authjwtapi\\services\\qrcodesyncprocessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D077DE9E-D441-4DB4-85BE-9E71B3A271B4}|AuthJwtAPI\\AuthJwtAPI.csproj|solutionrelative:authjwtapi\\services\\qrcodesyncprocessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ValidationService.cs",
+              "DocumentMoniker": "C:\\Users\\lenov\\OneDrive\\Desktop\\112025\\AuthJwtAPI\\AuthJwtAPI\\Services\\ValidationService.cs",
+              "RelativeDocumentMoniker": "AuthJwtAPI\\Services\\ValidationService.cs",
+              "ToolTip": "C:\\Users\\lenov\\OneDrive\\Desktop\\112025\\AuthJwtAPI\\AuthJwtAPI\\Services\\ValidationService.cs",
+              "RelativeToolTip": "AuthJwtAPI\\Services\\ValidationService.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAswHYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T11:08:34.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lenov\\OneDrive\\Desktop\\112025\\AuthJwtAPI\\AuthJwtAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "AuthJwtAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\lenov\\OneDrive\\Desktop\\112025\\AuthJwtAPI\\AuthJwtAPI\\appsettings.json",
+              "RelativeToolTip": "AuthJwtAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-11T11:11:08.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lenov\\OneDrive\\Desktop\\112025\\AuthJwtAPI\\AuthJwtAPI\\Program.cs",
+              "RelativeDocumentMoniker": "AuthJwtAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\lenov\\OneDrive\\Desktop\\112025\\AuthJwtAPI\\AuthJwtAPI\\Program.cs",
+              "RelativeToolTip": "AuthJwtAPI\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:50:43.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\lenov\\OneDrive\\Desktop\\112025\\AuthJwtAPI\\AuthJwtAPI\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "AuthJwtAPI\\Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\lenov\\OneDrive\\Desktop\\112025\\AuthJwtAPI\\AuthJwtAPI\\Services\\JwtService.cs",
+              "RelativeToolTip": "AuthJwtAPI\\Services\\JwtService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwBMAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:18:20.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "QrDetail.cs",
+              "DocumentMoniker": "C:\\Users\\lenov\\OneDrive\\Desktop\\112025\\AuthJwtAPI\\AuthJwtAPI\\Models\\QrDetail.cs",
+              "RelativeDocumentMoniker": "AuthJwtAPI\\Models\\QrDetail.cs",
+              "ToolTip": "C:\\Users\\lenov\\OneDrive\\Desktop\\112025\\AuthJwtAPI\\AuthJwtAPI\\Models\\QrDetail.cs",
+              "RelativeToolTip": "AuthJwtAPI\\Models\\QrDetail.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA5wA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:15:29.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "QrCodeController.cs",
+              "DocumentMoniker": "C:\\Users\\lenov\\OneDrive\\Desktop\\112025\\AuthJwtAPI\\AuthJwtAPI\\Controllers\\QrCodeController.cs",
+              "RelativeDocumentMoniker": "AuthJwtAPI\\Controllers\\QrCodeController.cs",
+              "ToolTip": "C:\\Users\\lenov\\OneDrive\\Desktop\\112025\\AuthJwtAPI\\AuthJwtAPI\\Controllers\\QrCodeController.cs",
+              "RelativeToolTip": "AuthJwtAPI\\Controllers\\QrCodeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T11:07:12.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "QrCodeSyncProcessService.cs",
+              "DocumentMoniker": "C:\\Users\\lenov\\OneDrive\\Desktop\\112025\\AuthJwtAPI\\AuthJwtAPI\\Services\\QrCodeSyncProcessService.cs",
+              "RelativeDocumentMoniker": "AuthJwtAPI\\Services\\QrCodeSyncProcessService.cs",
+              "ToolTip": "C:\\Users\\lenov\\OneDrive\\Desktop\\112025\\AuthJwtAPI\\AuthJwtAPI\\Services\\QrCodeSyncProcessService.cs",
+              "RelativeToolTip": "AuthJwtAPI\\Services\\QrCodeSyncProcessService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAswDAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T10:10:03.507Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
